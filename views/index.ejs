@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Pariwisata NTB</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>📊 Dashboard Pariwisata Nusa Tenggara Barat</h1>
+            <p class="subtitle">Visualisasi Data Pariwisata NTB</p>
+            <div class="identity">
+                <p><strong>Nama:</strong> [Nama Anda]</p>
+                <p><strong>NIM:</strong> [NIM Anda]</p>
+                <p><strong>Sumber Data:</strong> data.ntbprov.go.id</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Statistik Cards -->
+        <section class="stats-grid">
+            <div class="stat-card">
+                <h3>Total Data</h3>
+                <p class="stat-number" id="totalRecords">-</p>
+            </div>
+            <div class="stat-card">
+                <h3>Destinasi</h3>
+                <p class="stat-number" id="totalDestinations">-</p>
+            </div>
+            <div class="stat-card">
+                <h3>Total Wisatawan</h3>
+                <p class="stat-number" id="totalVisitors">-</p>
+            </div>
+            <div class="stat-card">
+                <h3>Rata-rata Kunjungan</h3>
+                <p class="stat-number" id="avgVisitors">-</p>
+            </div>
+        </section>
+
+        <!-- Charts Grid -->
+        <section class="charts-grid">
+            <!-- Chart 1: Bar Chart -->
+            <div class="chart-container">
+                <h2>📊 Jumlah Wisatawan per Destinasi</h2>
+                <canvas id="barChart"></canvas>
+            </div>
+
+            <!-- Chart 2: Line Chart -->
+            <div class="chart-container">
+                <h2>📈 Tren Kunjungan Wisatawan</h2>
+                <canvas id="lineChart"></canvas>
+            </div>
+
+            <!-- Chart 3: Pie Chart -->
+            <div class="chart-container">
+                <h2>🥧 Distribusi Jenis Wisatawan</h2>
+                <canvas id="pieChart"></canvas>
+            </div>
+
+            <!-- Chart 4: Horizontal Bar -->
+            <div class="chart-container">
+                <h2>🏖️ Top 10 Destinasi Favorit</h2>
+                <canvas id="horizontalBarChart"></canvas>
+            </div>
+
+            <!-- Chart 5: Doughnut Chart -->
+            <div class="chart-container">
+                <h2>🌍 Perbandingan Wisatawan Domestik vs Mancanegara</h2>
+                <canvas id="doughnutChart"></canvas>
+            </div>
+
+            <!-- Chart 6: Area Chart -->
+            <div class="chart-container">
+                <h2>📅 Perkembangan Kunjungan Bulanan</h2>
+                <canvas id="areaChart"></canvas>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Dashboard Pariwisata NTB - Tugas UTS Grafik dan Visualisasi</p>
+            <p>Dibuat dengan Node.js, Express, dan Chart.js</p>
+        </div>
+    </footer>
+
+    <script src="/script.js"></script>
+</body>
+</html>

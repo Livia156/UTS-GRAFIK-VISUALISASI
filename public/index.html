@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Pariwisata NTB</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="dashboard-header">
+        <h1>Dashboard Pariwisata Nusa Tenggara Barat</h1>
+        <p>Visualisasi Data Pariwisata NTB</p>
+        
+        <div class="info-user-container">
+            <div class="info-item">
+                <span class="info-label">Nama:</span> 
+                <span class="info-value">ELA LIVIA</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">NIM:</span> 
+                <span class="info-value">TI20230010</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">Sumber Data:</span> 
+                <span class="info-value">data.ntbprov.go.id</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="stats-grid">
+            <div class="stat-card">
+                <p class="stat-label">Total Data</p>
+                <span id="totalRecords" class="stat-value">0</span>
+            </div>
+            <div class="stat-card">
+                <p class="stat-label">Total Wisatawan</p>
+                <span id="totalVisitors" class="stat-value">0</span>
+            </div>
+            <div class="stat-card">
+                <p class="stat-label">Rata-rata Kunjungan</p>
+                <span id="avgVisitors" class="stat-value">0</span>
+            </div>
+        </section>
+
+        <section class="charts-grid">
+            <div class="chart-container">
+                <h2>📊 Jumlah Kunjungan Berdasarkan Jenis</h2>
+                <canvas id="barChart"></canvas>
+            </div>
+
+            <div class="chart-container">
+                <h2>📈 Tren Kunjungan Bulanan</h2>
+                <canvas id="lineChart"></canvas>
+            </div>
+
+            <div class="chart-container">
+                <h2>🥧 Distribusi Jenis Wisatawan</h2>
+                <canvas id="pieChart"></canvas>
+            </div>
+
+            <div class="chart-container">
+                <h2>🏆 Top 10 Periode Kunjungan</h2>
+                <canvas id="horizontalBarChart"></canvas>
+            </div>
+
+            <div class="chart-container">
+                <h2>🍩 Perbandingan Nusantara vs Mancanegara</h2>
+                <canvas id="doughnutChart"></canvas>
+            </div>
+
+            <div class="chart-container">
+                <h2>📉 Tren Akumulasi Kunjungan</h2>
+                <canvas id="areaChart"></canvas>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
